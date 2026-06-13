@@ -4,3 +4,14 @@ __pycache__/
 .env.example
 logs/
 rag_system.db
+多跳技术方案.md
+多跳qa.md
+分块策略.md
+记忆系统技术方案.md
+评估分析汇总.md
+数据库表设计.md
+文件上传技术方案.md
+项目源码解读.md
+RAG架构图.png
+RAG系统项目面试题详解.md
+RAG系统项目详解.md
